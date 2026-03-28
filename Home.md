@@ -2,6 +2,8 @@ Welcome to the multipage_superstore wiki!
 
 This multipage Power BI dashboard showcases key insights about the Superstore dataset.
 
+On the left-hand side of the page is navigation pane for the three pages, with the currently selected page's icon highlighted in blue, while the other pages are greyed out.
+
 Selecting a slicer shows all the relevant charts. the charts' titles change dynamically per the slicer's name. Here the number of customers' slicer is chosen.
 
 <img width="1373" height="657" alt="no ofcustomers" src="https://github.com/user-attachments/assets/da0376cf-bb26-4d4a-8104-9ecc3740d8a0" />
