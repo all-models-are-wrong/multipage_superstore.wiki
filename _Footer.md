@@ -1,1 +1,0 @@
-# [Next Page](https://github.com/all-models-are-wrong/multipage_superstore/wiki/Product-Details)
