@@ -1,6 +1,6 @@
 Welcome to the multipage_superstore wiki!
 
-This multipage Power BI dashboard showcases key insights about the Superstore dataset.
+This three-page Power BI dashboard showcases key insights about the Superstore dataset.
 
 On the left-hand side of the page is navigation pane for the three pages, with the currently selected page's icon highlighted in blue, while the other pages are greyed out.
 
